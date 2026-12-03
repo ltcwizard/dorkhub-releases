@@ -14,7 +14,8 @@ you can open any of the Dork apps from one location.
 
 DorkHub runs on the always-on computer. Everyone else just opens it in the app.
 
-Accounts, requests and chats are kept; they live in `%APPDATA%\DorkHub`
-(Windows) or `~/.local/share/dorkhub` (Linux), not in the download.
+Accounts, requests and chats are kept LOCALLY only; they live in `%APPDATA%\DorkHub`
+(Windows) or `~/.local/share/dorkhub` (Linux), not in the download or on any outside server.
+Your chats are private between you and the person/group you're chatting with.
 
 `SHA256SUMS.txt` in each release lets you check the downloads weren't corrupted.
